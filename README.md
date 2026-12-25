@@ -23,4 +23,10 @@ Bank XX menghadapi churn rate sebesar **21,1%**, yang artinya ribuan nasabah men
 - Dashboard (Slicer, Charts)
 
 ## Dashboard Overview
-![Dashboard Preview](https://github.com/Azizah-space/excel-customer-churn-analysis/blob/main/Overview.png)
+![Dashboard Preview](https://github.com/Azizah-space/excel-customer-churn-analysis/blob/main/Dashboard.png)
+
+## Analysis
+![Data Analysis](https://github.com/Azizah-space/excel-customer-churn-analysis/blob/main/Analysis.png)
+
+## Pivot
+![Pivot](https://github.com/Azizah-space/excel-customer-churn-analysis/blob/main/Pivot.png)
